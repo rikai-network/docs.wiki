@@ -1,4 +1,5 @@
 Before: [[Creating your first story]]
+
 There is routing within a story, and routing between stories.
 
 ## Routing within a story
