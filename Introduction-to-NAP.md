@@ -1,0 +1,1 @@
+Up Next: Creating your first FAQ
