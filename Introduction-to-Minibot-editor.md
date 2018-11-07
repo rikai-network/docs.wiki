@@ -29,4 +29,4 @@ After saving, don't be worried about this blank screen. Simply click on the "+" 
 ![image](https://user-images.githubusercontent.com/36943110/48108849-df4eaf80-e27f-11e8-8bb2-4d1dab4d1f7e.png)
 ![image](https://user-images.githubusercontent.com/36943110/48108931-5be18e00-e280-11e8-89bb-9f2d5418bd9f.png)
 
-proceed to [[building your first story]]
+Up next: [[Introduction to stories]]
