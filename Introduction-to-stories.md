@@ -4,7 +4,7 @@ On the left are the `widget`s that you will be using. Think of widgets as blocks
 ![image](https://user-images.githubusercontent.com/36943110/48110314-60a94080-e286-11e8-80ed-6b5b18702cf9.png)
 
 For example, ZAT-MSG is a message and ZAT-MENU is a button sent by the bot to the users!
-![image](https://user-images.githubusercontent.com/36943110/48114250-49278300-e299-11e8-8436-ad6b9209bbc4.png)
+![image](https://user-images.githubusercontent.com/36943110/48114386-cc48d900-e299-11e8-9ec4-032f373edc52.png)
 
 We call the selected parts `group`s. `group`s function to contain nodes within the story. Like a `story`, the bot does not go from one group to the other unless routed.
 ![image](https://user-images.githubusercontent.com/36943110/48112198-660b8880-e290-11e8-90d0-d14b7292a7bc.png)
