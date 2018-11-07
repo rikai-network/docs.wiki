@@ -14,3 +14,5 @@ PR1  is NOT the same as pr1 or Pr-1.
 6. You should keep a copy of the QR code image for future use.
 <br>Note: It is best to name the QR code image file with the same name you used to generate it.
 ![new qr code](images/oa/new-qr-code-2.png)
+
+Up next: [[Scripting]]
