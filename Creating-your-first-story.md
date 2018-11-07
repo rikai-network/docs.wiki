@@ -26,4 +26,4 @@ Let's start off by going through some of the most commonly used widgets.
 ![image](https://user-images.githubusercontent.com/36943110/48131386-e18a2b80-e2ca-11e8-95b7-ca3078ff3526.png)
 
 
-Up next: [[Routing in MP]]
+Up next: [[Basic routing in MP]]
