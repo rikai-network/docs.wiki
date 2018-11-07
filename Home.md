@@ -11,7 +11,7 @@ These are the relevant websites depending on the service you have with Rikai
 
 3. amplitude.com This is a third party website where we run our analytics.
 
-## Mini Program Chatbot
+## Mini Program Chatbot (BAP)
 We call our Mini Program bots "Minibot". <br>
 Go through the links below to become a chatbot scripter in no time. Don't worry its super simple! You don't need any coding knowledge to learn this
 - [[Introduction to Minibot editor]] <br>
@@ -20,4 +20,9 @@ Go through the links below to become a chatbot scripter in no time. Don't worry 
 - [[Basic routing in MP]]
 - [[Routing with regexes in MP]]
 
+## Official Account Chatbot (BAP)
 
+## NAP
+- [[Introduction to NAP]]
+- [[Creating your first FAQ]]
+- [[Linking NAP to Mini Program bot]]
