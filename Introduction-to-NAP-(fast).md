@@ -17,4 +17,4 @@ Here is where you can adjust the settings. Don't worry about this as we will set
 
 The rest of the tabs that were not mentioned are not relevant here.
 
-Up Next: [[Creating your first FAQ]]
+Up Next: [[Creating your first FAQ (fast)]]
