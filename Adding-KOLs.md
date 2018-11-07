@@ -31,3 +31,4 @@ Note: File size should not exceed 5M
 ![customer service plugin](images/oa/add-new-account-7.png)
 ![customer service plugin](images/oa/add-new-account-8.png)
 
+Up next: [[Adding Media]]
