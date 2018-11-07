@@ -72,3 +72,5 @@ URL cards look like articles, but you can link to any external web page, not jus
 4. Fill in the fields
 ![adding url card](images/oa/adding-url-card-3.png)
 5. You have successfully created a URL card.
+
+Up next: [[QR code]]
