@@ -25,10 +25,14 @@ We're almost there.
 - All you have to do is to click "ReTrain" and the system will train the bot!
 - This process usually takes about 100 seconds so a tip is to add more questions and train them all at one go when you're done.
 ![image](https://user-images.githubusercontent.com/36943110/48132908-003ef100-e2d0-11e8-9ea3-16ead221fc4e.png)
-
-- To check if training has started, 
+---
+### Check training log
+- Click on "Training Log".
+![image](https://user-images.githubusercontent.com/36943110/48133570-35e4d980-e2d2-11e8-8539-6b3fa118f758.png)
+- To check if training has started, look for "START fullTrain".
 ![image](https://user-images.githubusercontent.com/36943110/48133028-64fa4b80-e2d0-11e8-9e92-631e0eeadae4.png)
-- To check if the training is complete, click on Training Log and look out for this. When this text appears, training is complete!
+- To check if the training is complete, click on Training Log and look out for "COMPLETED". When this text appears, training is complete!
+![image](https://user-images.githubusercontent.com/36943110/48133479-d981ba00-e2d1-11e8-951f-d13eb9f61cbc.png)
 
 
 <br><br>
