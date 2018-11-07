@@ -1,3 +1,4 @@
+Before: [[Introduction to Minibot editor]]
 Before we carry on building the new story, let me introduce some terms that I'll be using. <br>
 
 On the left are the `widget`s that you will be using. Think of widgets as blocks that you can add into the chatbot. 
