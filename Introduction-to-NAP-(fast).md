@@ -7,7 +7,7 @@ Here is where you export and import your NAP data to and from a CSV file.
 ![image](https://user-images.githubusercontent.com/36943110/48116247-7e839f00-e2a0-11e8-8228-20b335bf1ad2.png)
 
 You will be using this tab the most. Here is where you can view, create and edit your FAQs.
-![image](https://user-images.githubusercontent.com/36943110/48116450-21d4b400-e2a1-11e8-87b3-89ca0dace046.png)
+
 
 This is where you can test how the system would process a phrase that you type in.
 ![image](https://user-images.githubusercontent.com/36943110/48116508-4c267180-e2a1-11e8-9f38-c242fb03f7e9.png)
