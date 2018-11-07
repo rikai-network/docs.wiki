@@ -1,1 +1,2 @@
+By default, all FAQs are linked to all the stories that you have created in your Mini Program bot. However, there may be instances where you want to limit a certain FAQ to some stories and this is where the tags come in.
 ![image](https://user-images.githubusercontent.com/36943110/48133455-c373f980-e2d1-11e8-9334-8f18b810e291.png)
