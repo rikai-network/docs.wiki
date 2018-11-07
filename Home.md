@@ -13,6 +13,8 @@ These are the relevant websites depending on the service you have with Rikai
 
 ## Mini Program Chatbot
 We call our Mini Program bots "Minibot". <br>
+Go through the links below to become a chatbot scripter in no time. Don't worry its super simple! You don't need any coding knowledge to learn this
+- [[Introduction]] <br>
 Click on the minibot tab on BAP. <br>
 Here you'll see the minibot zones. Think of them as folders to categorise your stories. To create a new zone, click on the "+" button.
  ![image](https://user-images.githubusercontent.com/36943110/48050970-9eeb2500-e1de-11e8-97af-6ed162be4547.png)
