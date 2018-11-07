@@ -34,4 +34,4 @@ Go through the links below to become a chatbot scripter in no time. Don't worry 
 ## NAP (fast)
 - [[Introduction to NAP (fast)]]
 - [[Creating your first FAQ (fast)]]
-- Advanced[[Linking NAP to Mini Program bot (fast)]]
+- [[Linking NAP to Mini Program bot (fast)]] (advanced)
