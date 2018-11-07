@@ -16,3 +16,4 @@ We call our Mini Program bots "Minibot". <br>
 Go through the links below to become a chatbot scripter in no time. Don't worry its super simple! You don't need any coding knowledge to learn this
 - [[Introduction to Minibot editor]] <br>
 - [[Introduction to stories]]
+- [[Creating your first story]]
