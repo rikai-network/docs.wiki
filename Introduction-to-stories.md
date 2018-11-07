@@ -13,3 +13,5 @@ A way you can picture a `story`, `group` & `node` is a story book. The `story` i
 
 After clicking on "+", a new group is created!
 ![image](https://user-images.githubusercontent.com/36943110/48109936-76b60180-e284-11e8-9355-0ca66131af16.png)
+
+Up next: [[Creating your first story]]
