@@ -21,6 +21,15 @@ Go through the links below to become a chatbot scripter in no time. Don't worry 
 - [[Routing with regexes in MP]]
 
 ## Official Account Chatbot (BAP)
+- [[Adding KOLs]]
+- [[Adding Media]]
+- [[QR Code]]
+- [[Scripting]]
+- [[Tracking on Amplitude]]
+- [[Advanced notes]]
+
+
+
 
 ## NAP (fast)
 - [[Introduction to NAP (fast)]]
