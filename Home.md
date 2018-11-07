@@ -14,5 +14,5 @@ These are the relevant websites depending on the service you have with Rikai
 ## Mini Program Chatbot
 We call our Mini Program bots "Minibot". <br>
 Go through the links below to become a chatbot scripter in no time. Don't worry its super simple! You don't need any coding knowledge to learn this
-- [[Introduction]] <br>
-- [[Building your first story]]
+- [[Introduction to Minibot editor]] <br>
+- [[Introduction to stories]]
