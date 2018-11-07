@@ -14,7 +14,4 @@ A `node` is made up of a widget and text. Unlike a `story` and `group`, `node`s 
 
 A way you can picture a `story`, `group` & `node` is a story book. The `story` is the book itself and every book should have a unque name to differentiate the books. The `group`s are the chapters in the book and the group names only have to be unique within the book. The `node`s are the different paragraphs and images that make up a chapter!
 
-After clicking on "+", a new group is created!
-![image](https://user-images.githubusercontent.com/36943110/48109936-76b60180-e284-11e8-9355-0ca66131af16.png)
-
 Up next: [[Creating your first story]]
