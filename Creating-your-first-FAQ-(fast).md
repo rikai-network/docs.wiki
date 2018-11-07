@@ -1,3 +1,5 @@
+Before: [[Introduction to NAP (fast)]]
+
 - Click on `New FAQ`
 ![image](https://user-images.githubusercontent.com/36943110/48117651-d6bca000-e2a4-11e8-8126-2dba8641e139.png)
 ---
