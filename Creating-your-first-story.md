@@ -6,13 +6,22 @@ ALWAYS name the first group "start". It is what the bot will look for when it en
 
 Let's start off by going through some of the most commonly used widgets. 
 `ZAT-MSG`: a message from the bot to user
-Add it into the selected group by clicking on `ZAT-MSG`. To select a group, simply click on the name of the group. In this case, it is already selected. You can tell that it is selected when it's pink in color.
-![image](https://user-images.githubusercontent.com/36943110/48114785-665d5100-e29b-11e8-98f3-ff40e0eac6db.png)
+<br>Add it into the selected group by clicking on `ZAT-MSG`. 
+<br>To select a group, simply click on the name of the group. In this case, it is already selected. You can tell that it is selected when it's pink in color.
+![image](https://user-images.githubusercontent.com/36943110/48130876-11383400-e2c9-11e8-9a2e-b8e976157118.png)
+
+`ZAT-IMAGE`: an image from the bot to user
+<br> You can input either the "path name" or a "url" under `src`
+![image](https://user-images.githubusercontent.com/36943110/48131153-0b8f1e00-e2ca-11e8-891f-6abaa60689b4.png)
+
+`ZAT-BLANK`: this widget has all the function that `ZAT-MSG` has, except for the text itself.
+<br> this is used when you want to add certain routes or variable, without affecting what the user sees
 
 `ZAT-MENU`: a button from the bot to user
+<br> Users can click on the button as a reply to the bot
+<br> Multiple buttons is supported. All you have to so is click on the "+" button.
+<br> Notice the `route` field? This is where the routing to another group can be done. Routing is possible in all widget types.
+![image](https://user-images.githubusercontent.com/36943110/48131386-e18a2b80-e2ca-11e8-95b7-ca3078ff3526.png)
 
-`ZAT-BLANK`:
-
-`ZAT-IMAGE`:
 
 Up next: [[Routing in MP]]
