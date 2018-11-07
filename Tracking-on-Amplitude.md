@@ -13,3 +13,5 @@ This is the platform to view the data collected from the QR codes.
 6. Select the Values that you want to track.
 7. If no data selected,   then the  data displayed will be the total data?
 ![amplitude tracking](images/oa/amplitude-tracking-1.png)
+
+Up next: [[Advanced notes]]
