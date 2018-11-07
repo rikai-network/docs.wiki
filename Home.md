@@ -17,3 +17,7 @@ Go through the links below to become a chatbot scripter in no time. Don't worry 
 - [[Introduction to Minibot editor]] <br>
 - [[Introduction to stories]]
 - [[Creating your first story]]
+- [[Basic routing in MP]]
+- [[Routing with regexes in MP]]
+
+
