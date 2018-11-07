@@ -13,7 +13,7 @@
 - Time to train your bot to get smart! Under "Add Training Items" Add different ways you would ask the same question. In this case, it can be "I want to know your name." or "How can I address you?"
 - Click `submit`!
 ![image](https://user-images.githubusercontent.com/36943110/48121901-286b2780-e2b1-11e8-84e1-330bbae10f24.png)
-<br>
+---
 Congrats you just created your very first FAQ!
-<br>
+<br><br>
 Up next: [[Linking NAP to Mini Program bot (fast)]]
