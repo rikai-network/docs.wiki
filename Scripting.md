@@ -166,3 +166,5 @@ When kol2’s QR code is scanned, an image will appear followed by the text “C
 
 < topic 
   ```
+
+Up next: [[Tracking on Amplitude]]
