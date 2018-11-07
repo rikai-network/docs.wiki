@@ -1,3 +1,5 @@
+Before: [[Introduction to stories]]
+
 - Create a `group` by clicking on "+".
 ![image](https://user-images.githubusercontent.com/36943110/48109936-76b60180-e284-11e8-9355-0ca66131af16.png)
 
